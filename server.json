@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.amacunia/10-k-10-q-8-k-form-4-filing-deadlines",
+  "title": "Public Company Filing Deadlines",
+  "description": "When is a US public company filing due (10-K, 10-Q, 8-K, Form 4 and more), and was it on time?",
+  "version": "0.1.0",
+  "websiteUrl": "https://filing-deadlines.amacunia.fr/",
+  "icons": [
+    {
+      "src": "https://filing-deadlines.amacunia.fr/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Marcoco27/public-company-filing-deadlines-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filing-deadlines.amacunia.fr/mcp"
+    }
+  ]
+}
