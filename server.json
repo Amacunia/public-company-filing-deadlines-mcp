@@ -5,6 +5,15 @@
   "description": "When is a US public company filing due (10-K, 10-Q, 8-K, Form 4 and more), and was it on time?",
   "version": "0.1.2",
   "websiteUrl": "https://filing-deadlines.amacunia.fr/",
+  "icons": [
+    {
+      "src": "https://filing-deadlines.amacunia.fr/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Amacunia/public-company-filing-deadlines-mcp",
     "source": "github"
